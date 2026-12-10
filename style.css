@@ -478,7 +478,7 @@ main {
     min-height: calc(100vh - 260px);
 }
 
-main > h1 {
+main > h1, .page-head-row > h1 {
     font-family: var(--display);
     font-weight: 800;
     font-size: var(--fs-h1);
@@ -497,6 +497,12 @@ main > h1 {
     max-width: 62ch;
 }
 .page-eyebrow { margin-top: var(--s-7); }
+/* titre de page + bouton d'accès à droite (passe dessous sur mobile) */
+.page-head-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.6rem 1.5rem; }
+.page-head-row > h1 { margin-bottom: 0; }
+.page-head-row .btn { margin-bottom: 0.6rem; }
+.page-head-row + .page-intro { margin-top: 1rem; }
+.role-list { margin: 0.2rem 0 0.2rem; }
 
 section { margin-bottom: var(--section-gap); }
 
@@ -1781,8 +1787,18 @@ h3 {
     clip-path: polygon(8px 0, 100% 0, 100% 100%, 0 100%, 0 8px);
 }
 [data-theme="dark"] .cert-badge { background: #2E3038; }
-.cert-card[data-provider="pix"] .cert-badge { background: var(--blue-plate); }
-.cert-card[data-provider="cisco"] .cert-badge { background: var(--blue-plate); }
+/* code couleur par organisme : aplat du badge (texte blanc, AA) + encre de la pastille */
+.cert-card { --prov: var(--line); --prov-ink: var(--text); }
+.cert-card[data-provider="anthropic"], .chip[data-provider="anthropic"] { --prov: #C2410C; --prov-ink: #B43C0B; }
+.cert-card[data-provider="cisco"], .chip[data-provider="cisco"] { --prov: #1F7A44; --prov-ink: #1F7A44; }
+.cert-card[data-provider="pix"], .chip[data-provider="pix"] { --prov: var(--blue-plate); --prov-ink: var(--blue); }
+[data-theme="dark"] .cert-card[data-provider="anthropic"] { --prov-ink: #F08A55; }
+[data-theme="dark"] .cert-card[data-provider="cisco"] { --prov-ink: #4CD285; }
+[data-theme="dark"] .cert-card[data-provider="pix"] { --prov-ink: #7FA6FF; }
+.cert-card .cert-badge { background: var(--prov); }
+.cert-card .cert-pill { color: var(--prov-ink); border-color: currentColor; }
+.cert-card::after { content: ""; position: absolute; left: -1.5px; right: -1.5px; top: -1.5px; height: 4px; background: var(--prov); }
+.cert-filter .chip[data-provider]::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 0.45rem; background: var(--prov); vertical-align: 0.05em; }
 .cert-card h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; }
 .cert-card .cert-pill { align-self: flex-start; margin-bottom: 0.8rem; }
 .cert-meta {
@@ -2647,7 +2663,7 @@ html.shutter-in main { animation-delay: .3s; }
     .panel-stage { max-width: 460px; width: 100%; min-width: 0; }
     .panel-stage::before { display: block; }
     .hero-stage .status-panel { transform: translateX(-16px); }
-    main > h1 { margin-top: var(--s-3); }
+    main > h1, .page-head-row > h1 { margin-top: var(--s-3); }
 }
 /* v5 : la nav tient sur une ligne à toutes les largeurs (avant : le bouton
    thème sortait de l'écran entre 760 et 830 px) */

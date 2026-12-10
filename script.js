@@ -288,7 +288,7 @@
   const CHECK_TIMEOUT_MS = 4000;          // au-delà : « timeout »
   const GITHUB_CACHE_MS  = 10 * 60e3;     // API publique limitée à 60 requêtes / h / IP
   const MONITOR_EVERY_MS = 20000;         // un check toutes les 20 s, panneau visible
-  const OFFLINE_CACHE    = 'sh14-kit-v3'; // même nom que dans sw.js
+  const OFFLINE_CACHE    = 'sh14-kit-v4'; // même nom que dans sw.js
   const PILL = { up: 'UP', cache: 'CACHE', down: 'DOWN', api: 'API' };
 
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -684,7 +684,7 @@
   const PAGE_LABELS = {
     'index.html': 'Accueil', 'epreuve.html': 'Épreuves', 'projet.html': 'Projets',
     'veille.html': 'Veille', 'certifs.html': 'Certifications', 'contact.html': 'Contact',
-    'mentions-legales.html': 'Mentions légales', 'hangar.html': 'Hangar SH-14'
+    'mentions-legales.html': 'Mentions légales', 'hangar.html': 'Hangar SH-14', 'ecole.html': 'Réalisations à l\'école'
   };
   const navigate = (url) => {
     const root = document.documentElement;
@@ -824,7 +824,7 @@
      ============================================================ */
   const KIT_FILES = [
     './', './index.html', './epreuve.html', './projet.html', './veille.html', './certifs.html',
-    './contact.html', './mentions-legales.html', './hangar.html', './404.html',
+    './contact.html', './mentions-legales.html', './hangar.html', './ecole.html', './404.html',
     './style.css', './script.js', './pilote.js', './favicon.svg', './site.webmanifest',
     './fichiers/icon-192.png', './fichiers/allianc3-logo.png', './fichiers/allianc3-mark.png',
     './fichiers/schola-nova-logo.png',
@@ -1362,6 +1362,7 @@
       { icon: '05', label: 'Contact',               hint: 'page', file: 'contact.html', kw: NOTICE_KW, run: () => go('contact.html') },
       { icon: 'THM', label: 'Basculer le thème KIT / BOX ART', hint: 'action', run: toggleTheme },
       { icon: 'SH', label: 'Appeler le pilote SH-14', hint: 'mascotte', run: () => emit('kit:call') },
+      { icon: 'TP', label: 'Réalisations à l\'école — les TP', hint: 'page', kw: 'tp école formation travaux pratiques cours', run: () => go('ecole.html') },
       { icon: 'HGR', label: 'Hangar SH-14 — la fiche du robot', hint: 'page', kw: 'robot mascotte pilote making-of poses', run: () => go('hangar.html') },
       { icon: 'OFF', label: 'Mode oral : embarquer tout le site hors ligne', hint: 'action', run: runEmbark },
       { icon: 'LEG', label: 'Mentions légales',     hint: 'page',   run: () => go('mentions-legales.html') },

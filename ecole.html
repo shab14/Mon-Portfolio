@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    /* Avant le 1er rendu : thème sauvegardé (plus de flash clair en mode sombre),
+       classe .js (sans JS, rien n'est caché), volet de transition si on arrive
+       d'une autre page du kit. */
+    (function (h) {
+        h.classList.add('js');
+        try {
+            var t = localStorage.getItem('theme');
+            if (!t && window.matchMedia) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            if (t) h.setAttribute('data-theme', t);
+            var n = sessionStorage.getItem('kit-nav');
+            if (n) {
+                sessionStorage.removeItem('kit-nav');
+                if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    h.classList.add('shutter-in');
+                    h.style.setProperty('--shutter-label', JSON.stringify(n));
+                }
+            }
+        } catch (e) {}
+    })(document.documentElement);
+    </script>
+    <title>Réalisations à l'école | Shabdpreet Singh</title>
+    <meta name="description" content="Réalisations en cours de formation de Shabdpreet Singh, BTS SIO SISR : travaux pratiques Windows Server, réseau Cisco, filtrage, virtualisation, GLPI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="apple-touch-icon" href="./fichiers/icon-192.png">
+    <link rel="canonical" href="https://shab14.github.io/Mon-Portfolio/ecole.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Réalisations à l\'école | Shabdpreet Singh">
+    <meta property="og:description" content="Les travaux pratiques du BTS SIO SISR de Shabdpreet Singh.">
+    <meta name="theme-color" content="#D42B1E">
+
+    <meta property="og:image" content="https://shab14.github.io/Mon-Portfolio/fichiers/og-image.png">
+    <meta property="og:image:alt" content="SH-14, le robot pilote du portfolio, sur la plaque rouge du kit — Shabdpreet Singh, BTS SIO SISR en alternance chez ALLIANC3">
+    <meta property="og:url" content="https://shab14.github.io/Mon-Portfolio/ecole.html">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://shab14.github.io/Mon-Portfolio/fichiers/og-image.png">
+    <meta name="twitter:image:alt" content="SH-14, le robot pilote du portfolio, sur la plaque rouge du kit — Shabdpreet Singh, BTS SIO SISR en alternance chez ALLIANC3">
+    <meta name="twitter:title" content="Réalisations à l\'école | Shabdpreet Singh">
+    <meta name="twitter:description" content="Les travaux pratiques du BTS SIO SISR de Shabdpreet Singh.">
+    <link rel="manifest" href="./site.webmanifest">
+</head>
+<body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <div class="read-progress"></div>
+    <nav>
+        <div class="nav-container">
+            <a href="./index.html" class="logo">
+                <span class="logo-mark"><span class="lm-s">S</span><span class="lm-v" aria-hidden="true"></span></span>
+                <span class="logo-text">Shabdpreet Singh</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./ecole.html">Épreuves</a></li>
+                <li><a href="./projet.html">Projets</a></li>
+                <li><a href="./veille.html">Veille</a></li>
+                <li><a href="./certifs.html">Certifications</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair/sombre" title="Thème clair/sombre">
+                    <span class="moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></span>
+                    <span class="sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><rect x="8" y="8" width="8" height="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" data-pl-hello="focus|Les TP de la classe. Le terrain commence ici.">
+        <span class="page-eyebrow"><span class="dot"></span> Formation · travaux pratiques</span>
+        <div class="page-head-row">
+            <h1 data-tw>Réalisations à l'école</h1>
+            <a href="./projet.html" class="btn btn-outline">Mes projets <span class="arr">→</span></a>
+        </div>
+        <p class="page-intro">Les travaux pratiques menés en classe pendant le BTS SIO option SISR. Le projet d’école complet, la supervision avec Centreon, est détaillé dans <a href="./projet.html">Mes projets</a>.</p>
+
+        <section>
+        <h2 class="section-title" data-step="01" data-pl="check|Chaque TP coche des compétences du bloc 1."><span class="st-text">Travaux pratiques</span></h2>
+        <div class="grid">
+            <article class="card project-card reveal" data-i="1" data-part="TP-01">
+                <span class="project-tag">TP en classe</span>
+                <h3>Windows Server : installation, DHCP et DNS</h3>
+                <p>Installation d’un serveur sous VMware Workstation, puis mise en service de l’adressage automatique (DHCP) et de la résolution de noms (DNS).</p>
+                <div class="cert-meta"><strong>Période :</strong> Sept. à oct. 2025</div>
+                <div class="project-stack"><span>Windows Server</span><span>VMware Workstation</span><span>DHCP</span><span>DNS</span></div>
+                <div class="ref-skills">
+                  <span class="ref-skills-k">Compétences du référentiel</span>
+                  <ul class="ref-chips" aria-label="Compétences du référentiel">
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
+                  </ul>
+                </div>
+            </article>
+            <article class="card project-card reveal" data-i="2" data-part="TP-02">
+                <span class="project-tag">TP en classe</span>
+                <h3>Réseau Cisco : VLAN et routage inter-VLAN</h3>
+                <p>Segmentation du réseau en VLAN, configuration des switchs (interfaces, ports trunk) puis routage entre les VLAN.</p>
+                <div class="cert-meta"><strong>Période :</strong> Nov. 2025 à janv. 2026</div>
+                <div class="project-stack"><span>Cisco · Packet Tracer</span><span>VLAN / Trunk</span><span>Routage</span></div>
+                <div class="ref-skills">
+                  <span class="ref-skills-k">Compétences du référentiel</span>
+                  <ul class="ref-chips" aria-label="Compétences du référentiel">
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
+                  </ul>
+                </div>
+            </article>
+            <article class="card project-card reveal" data-i="3" data-part="TP-03">
+                <span class="project-tag">TP en classe</span>
+                <h3>Filtrage réseau</h3>
+                <p>Écriture de règles pour autoriser ou bloquer des flux, puis contrôle du résultat.</p>
+                <div class="cert-meta"><strong>Période :</strong> Févr. 2026</div>
+                <div class="project-stack"><span>ACL</span><span>Filtrage</span></div>
+                <div class="ref-skills">
+                  <span class="ref-skills-k">Compétences du référentiel</span>
+                  <ul class="ref-chips" aria-label="Compétences du référentiel">
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
+                  </ul>
+                </div>
+            </article>
+            <article class="card project-card reveal" data-i="4" data-part="TP-04">
+                <span class="project-tag">TP en classe</span>
+                <h3>Virtualisation et serveur web</h3>
+                <p>Création de machines virtuelles de test et mise en service d’un serveur web Apache.</p>
+                <div class="cert-meta"><strong>Période :</strong> Mars à avr. 2026</div>
+                <div class="project-stack"><span>VMware Workstation</span><span>Apache</span></div>
+                <div class="ref-skills">
+                  <span class="ref-skills-k">Compétences du référentiel</span>
+                  <ul class="ref-chips" aria-label="Compétences du référentiel">
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
+                  </ul>
+                </div>
+            </article>
+            <article class="card project-card reveal" data-i="5" data-part="TP-05">
+                <span class="project-tag">TP en classe</span>
+                <h3>Droits d’accès et GLPI</h3>
+                <p>Gestion des droits sur des ressources, puis déploiement de GLPI (gestion de parc et tickets) sur un serveur LAMP Debian.</p>
+                <div class="cert-meta"><strong>Période :</strong> Mai à juin 2026</div>
+                <div class="project-stack"><span>Debian</span><span>Apache / MariaDB / PHP</span><span>GLPI</span></div>
+                <div class="ref-skills">
+                  <span class="ref-skills-k">Compétences du référentiel</span>
+                  <ul class="ref-chips" aria-label="Compétences du référentiel">
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
+                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
+                  </ul>
+                </div>
+            </article>
+        </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://github.com/shab14" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/shabdpreet-singh-401012376/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="./fichiers/CV_Shabdpreet_Singh.pdf" download>CV</a>
+            <a href="./hangar.html">Hangar SH-14</a>
+        </div>
+        <p>© 2026 Shabdpreet Singh — Portfolio · kit v5 · <a href="./mentions-legales.html">Mentions légales</a></p>
+        <p class="footer-uptime"><span class="status-led"></span>Tous les systèmes sont opérationnels</p>
+        <p class="footer-alt">En alternance chez <img class="footer-brand" src="./fichiers/allianc3-mark.png" alt="" width="18" height="18" loading="lazy"> <strong>Allianc3</strong></p>
+        <p class="footer-clock" id="clock"></p>
+    </footer>
+    <div class="incident-toast" id="incidentToast" aria-hidden="true">Alerte simulée — <span class="ok2">tous systèmes rétablis ✓</span></div>
+    <button class="scroll-top" id="scrollTop" type="button" aria-label="Remonter en haut">↑</button>
+    <script src="./pilote.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
