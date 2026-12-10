@@ -4759,3 +4759,12 @@ footer .kit-bolt, .hg-plinth .kit-bolt { color: rgba(255, 255, 255, 0.5); }
 
 /* Plaque ALLIANC3 : même hauteur de plaque que celle de l'école */
 .company-bloc .school-frame { min-height: 142px; display: grid; place-items: center; }
+
+/* Réalisations à l'école : intro de domaine, compétences du domaine, cartes de TP compactes */
+.tp-intro { margin: -0.4rem 0 0.8rem; }
+.ref-chips--section { margin-bottom: 1.4rem; }
+.tp-card h3 { margin-bottom: 0.45rem; }
+.tp-card .cert-meta { margin: 0.6rem 0 0; }
+.tp-exos { margin: 0.7rem 0 0; gap: 0.3rem; }
+.tp-exos li { font-size: 0.88rem; }
+.tp-card .project-stack { margin-top: auto; padding-top: 0.9rem; }

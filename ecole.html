@@ -25,7 +25,7 @@
     })(document.documentElement);
     </script>
     <title>Réalisations à l'école | Shabdpreet Singh</title>
-    <meta name="description" content="Réalisations en cours de formation de Shabdpreet Singh, BTS SIO SISR : travaux pratiques Windows Server, réseau Cisco, filtrage, virtualisation, GLPI.">
+    <meta name="description" content="Réalisations en cours de formation de Shabdpreet Singh, BTS SIO SISR : Windows Server, Active Directory, Debian, virtualisation, VLAN, routage RIP, NAT, SSH sous Cisco Packet Tracer.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -76,86 +76,141 @@
         </div>
     </nav>
 
-    <main id="main" data-pl-hello="focus|Les TP de la classe. Le terrain commence ici.">
-        <span class="page-eyebrow"><span class="dot"></span> Formation · travaux pratiques</span>
+    <main id="main" data-pl-hello="focus|Windows, Linux, Cisco : les TP de la classe.">
+        <span class="page-eyebrow"><span class="dot"></span> Formation · 17 réalisations en 4 domaines</span>
         <div class="page-head-row">
             <h1 data-tw>Réalisations à l'école</h1>
             <a href="./projet.html" class="btn btn-outline">Mes projets <span class="arr">→</span></a>
         </div>
-        <p class="page-intro">Les travaux pratiques menés en classe pendant le BTS SIO option SISR. Le projet d’école complet, la supervision avec Centreon, est détaillé dans <a href="./projet.html">Mes projets</a>.</p>
+        <p class="page-intro">Les travaux pratiques menés en classe pendant le BTS SIO option SISR : Windows, Linux, virtualisation et réseau sous Cisco Packet Tracer. Le projet d’école complet, la supervision avec Centreon, est détaillé dans <a href="./projet.html">Mes projets</a>.</p>
 
         <section>
-        <h2 class="section-title" data-step="01" data-pl="check|Chaque TP coche des compétences du bloc 1."><span class="st-text">Travaux pratiques</span></h2>
-        <div class="grid">
-            <article class="card project-card reveal" data-i="1" data-part="TP-01">
-                <span class="project-tag">TP en classe</span>
-                <h3>Windows Server : installation, DHCP et DNS</h3>
-                <p>Installation d’un serveur sous VMware Workstation, puis mise en service de l’adressage automatique (DHCP) et de la résolution de noms (DNS).</p>
-                <div class="cert-meta"><strong>Période :</strong> Sept. à oct. 2025</div>
-                <div class="project-stack"><span>Windows Server</span><span>VMware Workstation</span><span>DHCP</span><span>DNS</span></div>
-                <div class="ref-skills">
-                  <span class="ref-skills-k">Compétences du référentiel</span>
-                  <ul class="ref-chips" aria-label="Compétences du référentiel">
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
-                  </ul>
-                </div>
+        <h2 class="section-title" data-step="01"><span class="st-text">Windows</span></h2>
+        <p class="page-intro tp-intro">Postes clients et serveurs Windows, de l’installation aux services d’annuaire.</p>
+        <ul class="ref-chips ref-chips--section" aria-label="Compétences du référentiel"><li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li><li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Installer, tester et déployer une solution d’infrastructure réseau</span></li></ul>
+        <div class="grid tp-grid">
+            <article class="card project-card tp-card reveal" data-i="1" data-part="W-01">
+                <h3>Windows client 10 et 11</h3>
+                <p>Installation et configuration des postes clients. TP noté le 18/12/2025.</p>
+                <div class="cert-meta"><strong>Période :</strong> Déc. 2025</div>
+                <div class="project-stack"><span>Windows 10</span><span>Windows 11</span></div>
             </article>
-            <article class="card project-card reveal" data-i="2" data-part="TP-02">
-                <span class="project-tag">TP en classe</span>
-                <h3>Réseau Cisco : VLAN et routage inter-VLAN</h3>
-                <p>Segmentation du réseau en VLAN, configuration des switchs (interfaces, ports trunk) puis routage entre les VLAN.</p>
-                <div class="cert-meta"><strong>Période :</strong> Nov. 2025 à janv. 2026</div>
-                <div class="project-stack"><span>Cisco · Packet Tracer</span><span>VLAN / Trunk</span><span>Routage</span></div>
-                <div class="ref-skills">
-                  <span class="ref-skills-k">Compétences du référentiel</span>
-                  <ul class="ref-chips" aria-label="Compétences du référentiel">
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
-                  </ul>
-                </div>
+            <article class="card project-card tp-card reveal" data-i="2" data-part="W-02">
+                <h3>Windows Server — DNS, DHCP, routage</h3>
+                <p>Installation de Windows Server avec les rôles DNS, DHCP et routage : étendues DHCP, zones de recherche directe et inverse, routes statiques.</p>
+                <div class="cert-meta"><strong>Période :</strong> Sept. 2025</div>
+                <div class="project-stack"><span>Windows Server</span><span>DNS</span><span>DHCP</span><span>Routage</span></div>
             </article>
-            <article class="card project-card reveal" data-i="3" data-part="TP-03">
-                <span class="project-tag">TP en classe</span>
-                <h3>Filtrage réseau</h3>
-                <p>Écriture de règles pour autoriser ou bloquer des flux, puis contrôle du résultat.</p>
-                <div class="cert-meta"><strong>Période :</strong> Févr. 2026</div>
-                <div class="project-stack"><span>ACL</span><span>Filtrage</span></div>
-                <div class="ref-skills">
-                  <span class="ref-skills-k">Compétences du référentiel</span>
-                  <ul class="ref-chips" aria-label="Compétences du référentiel">
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
-                  </ul>
-                </div>
+            <article class="card project-card tp-card reveal" data-i="3" data-part="W-03">
+                <h3>Active Directory avancé</h3>
+                <p>Active Directory complet : intégration de membres à la forêt et au domaine, délégation d’administration, création d’OU et gestion des droits. Déploiement de GPO ciblées.</p>
+                <div class="cert-meta"><strong>Période :</strong> Oct. 2025</div>
+                <div class="project-stack"><span>Active Directory</span><span>OU</span><span>GPO</span><span>Délégation</span></div>
             </article>
-            <article class="card project-card reveal" data-i="4" data-part="TP-04">
-                <span class="project-tag">TP en classe</span>
-                <h3>Virtualisation et serveur web</h3>
-                <p>Création de machines virtuelles de test et mise en service d’un serveur web Apache.</p>
-                <div class="cert-meta"><strong>Période :</strong> Mars à avr. 2026</div>
-                <div class="project-stack"><span>VMware Workstation</span><span>Apache</span></div>
-                <div class="ref-skills">
-                  <span class="ref-skills-k">Compétences du référentiel</span>
-                  <ul class="ref-chips" aria-label="Compétences du référentiel">
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
-                  </ul>
-                </div>
+            <article class="card project-card tp-card reveal" data-i="4" data-part="W-04">
+                <h3>Droits utilisateurs et groupes</h3>
+                <p>Création des comptes et des groupes, attribution et vérification des droits d’accès.</p>
+                <div class="project-stack"><span>Utilisateurs</span><span>Groupes</span><span>Permissions</span></div>
             </article>
-            <article class="card project-card reveal" data-i="5" data-part="TP-05">
-                <span class="project-tag">TP en classe</span>
-                <h3>Droits d’accès et GLPI</h3>
-                <p>Gestion des droits sur des ressources, puis déploiement de GLPI (gestion de parc et tickets) sur un serveur LAMP Debian.</p>
-                <div class="cert-meta"><strong>Période :</strong> Mai à juin 2026</div>
-                <div class="project-stack"><span>Debian</span><span>Apache / MariaDB / PHP</span><span>GLPI</span></div>
-                <div class="ref-skills">
-                  <span class="ref-skills-k">Compétences du référentiel</span>
-                  <ul class="ref-chips" aria-label="Compétences du référentiel">
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li>
-                    <li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li>
-                  </ul>
-                </div>
+            <article class="card project-card tp-card reveal" data-i="5" data-part="W-05">
+                <h3>GLPI</h3>
+                <p>Déploiement de GLPI pour la gestion de parc et le suivi des tickets.</p>
+                <div class="project-stack"><span>GLPI</span></div>
+            </article>
+        </div>
+        </section>
+
+        <section>
+        <h2 class="section-title" data-step="02"><span class="st-text">Linux</span></h2>
+        <p class="page-intro tp-intro">Debian en poste client et en serveur, administré en ligne de commande.</p>
+        <ul class="ref-chips ref-chips--section" aria-label="Compétences du référentiel"><li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Gérer le patrimoine informatique</span></li><li tabindex="0" data-bloc="B1"><b title="Bloc 1 — Support et mise à disposition de services informatiques (E5)">B1</b><span>Mettre à disposition des utilisateurs un service informatique</span></li><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Installer, tester et déployer une solution d’infrastructure réseau</span></li></ul>
+        <div class="grid tp-grid">
+            <article class="card project-card tp-card reveal" data-i="6" data-part="L-01">
+                <h3>Debian 12 et 13 en poste client</h3>
+                <p>Installation et prise en main de Debian sur poste client.</p>
+                <div class="project-stack"><span>Debian 12</span><span>Debian 13</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="1" data-part="L-02">
+                <h3>Serveur DHCP Debian avec failover</h3>
+                <p>Serveur DHCP sous Debian, doublé d’un second serveur en failover pour la continuité du service.</p>
+                <div class="project-stack"><span>Debian</span><span>DHCP</span><span>Failover</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="2" data-part="L-03">
+                <h3>Serveur DNS Debian</h3>
+                <p>Mise en service de la résolution de noms sur un serveur Debian.</p>
+                <div class="project-stack"><span>Debian</span><span>DNS</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="3" data-part="L-04">
+                <h3>Debian en routeur</h3>
+                <p>Configuration d’un serveur Debian pour router entre plusieurs réseaux.</p>
+                <div class="project-stack"><span>Debian</span><span>Routage</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="4" data-part="L-05">
+                <h3>Droits utilisateurs et groupes, SSH</h3>
+                <p>Gestion des comptes, des groupes et des droits sous Linux, administration à distance en SSH.</p>
+                <div class="project-stack"><span>Utilisateurs</span><span>Groupes</span><span>SSH</span></div>
+            </article>
+        </div>
+        </section>
+
+        <section>
+        <h2 class="section-title" data-step="03"><span class="st-text">Virtualisation</span></h2>
+        <p class="page-intro tp-intro">Les machines des TP tournent sur un hyperviseur.</p>
+        <ul class="ref-chips ref-chips--section" aria-label="Compétences du référentiel"><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Installer, tester et déployer une solution d’infrastructure réseau</span></li></ul>
+        <div class="grid tp-grid">
+            <article class="card project-card tp-card reveal" data-i="5" data-part="V-01">
+                <h3>Hyperviseur VMware de type 1</h3>
+                <p>Installation d’une machine virtuelle sur un hyperviseur VMware de type 1.</p>
+                <div class="project-stack"><span>VMware</span><span>Hyperviseur type 1</span><span>Machine virtuelle</span></div>
+            </article>
+        </div>
+        </section>
+
+        <section>
+        <h2 class="section-title" data-step="04"><span class="st-text">Cisco Packet Tracer</span></h2>
+        <p class="page-intro tp-intro">Exercices de réseau simulés sous Cisco Packet Tracer, regroupés par thème, de l’adressage à la sécurité des accès.</p>
+        <ul class="ref-chips ref-chips--section" aria-label="Compétences du référentiel"><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Concevoir une solution d’infrastructure réseau</span></li><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Installer, tester et déployer une solution d’infrastructure réseau</span></li><li tabindex="0" data-bloc="B2"><b title="Bloc 2 — Administration des systèmes et des réseaux (E6)">B2</b><span>Exploiter, dépanner et superviser une solution d’infrastructure réseau</span></li></ul>
+        <div class="grid tp-grid">
+            <article class="card project-card tp-card reveal" data-i="6" data-part="C-01">
+                <h3>Adressage VLSM et routage statique</h3>
+                <p>Découpage d’un réseau en sous-réseaux de tailles variables (VLSM) et routes statiques entre les sites.</p>
+                <div class="cert-meta"><strong>Période :</strong> Oct. 2025 — janv. 2026</div>
+                <ul class="veille-axes tp-exos"><li>Évaluation du 30/10/2025 : VLSM et routage statique</li><li>Routage statique et découpage réseau</li><li>VLSM et routage statique</li></ul>
+                <div class="project-stack"><span>VLSM</span><span>Routage statique</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="1" data-part="C-02">
+                <h3>VLAN et routage inter-VLAN</h3>
+                <p>Segmentation en VLAN, ports trunk, routage entre les VLAN et adressage DHCP par VLAN.</p>
+                <div class="cert-meta"><strong>Période :</strong> Nov. 2025 — janv. 2026</div>
+                <ul class="veille-axes tp-exos"><li>VLAN, DHCP et VLSM</li><li>VLAN et routage inter-VLAN</li><li>Démo : VLAN et routage inter-VLAN</li><li>Routage inter-VLAN, RIP et routeur DHCP</li></ul>
+                <div class="project-stack"><span>VLAN</span><span>Trunk</span><span>Inter-VLAN</span><span>DHCP</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="2" data-part="C-03">
+                <h3>Routage dynamique RIP</h3>
+                <p>Routage dynamique RIPv2 sur des réseaux en VLAN et VLSM, jusqu’aux services DHCP et DNS.</p>
+                <div class="cert-meta"><strong>Période :</strong> Déc. 2025 — oct. 2026</div>
+                <ul class="veille-axes tp-exos"><li>VLSM, VLAN et RIPv2</li><li>VLSM, RIP et VLAN (03/03/2026)</li><li>TP 3 : routage RIP</li><li>TP 4 : routage RIP, DHCP et DNS</li></ul>
+                <div class="project-stack"><span>RIPv2</span><span>VLAN</span><span>VLSM</span><span>DNS</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="3" data-part="C-04">
+                <h3>Services réseau : DHCP, NAT et PAT</h3>
+                <p>DHCP porté par le routeur, traduction d’adresses NAT et PAT pour la sortie vers Internet.</p>
+                <div class="cert-meta"><strong>Période :</strong> Déc. 2025 — mars 2026</div>
+                <ul class="veille-axes tp-exos"><li>DHCP sur routeur</li><li>NAT et PAT</li><li>VLSM et NAT (05/03/2026)</li></ul>
+                <div class="project-stack"><span>DHCP</span><span>NAT</span><span>PAT</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="4" data-part="C-05">
+                <h3>Sécuriser les accès</h3>
+                <p>Administration à distance des équipements, du Telnet au SSH, et protection contre les faux serveurs DHCP (DHCP snooping).</p>
+                <div class="cert-meta"><strong>Période :</strong> Mars 2026</div>
+                <ul class="veille-axes tp-exos"><li>Telnet</li><li>SSH</li><li>DHCP snooping</li></ul>
+                <div class="project-stack"><span>Telnet</span><span>SSH</span><span>DHCP snooping</span></div>
+            </article>
+            <article class="card project-card tp-card reveal" data-i="5" data-part="C-06">
+                <h3>TP de révision</h3>
+                <p>Révision des notions de 1re année sur une maquette complète.</p>
+                <div class="cert-meta"><strong>Période :</strong> Oct. 2026</div>
+                <div class="project-stack"><span>Révision</span></div>
             </article>
         </div>
         </section>
